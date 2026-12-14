@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EvoLinkBench demo</title>
+<meta name="description" content="Retrieval finds both ends of a chain of facts and misses the link between them. This benchmark tests whether a knowledge graph can discover such hidden relations and write them back.">
+<link rel="preload" href="../../assets/Archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<div style="--theme:#43277A;--accent:#FFB59A;--ink:#2A1551">
+<header class="bar"><div class="wrap"><a href="../../index.html">Qianxi Liu</a><h1><em>EvoLinkBench:</em> A Benchmark and Framework for Knowledge Graph Self-Evolution in Memory-Augmented Agents</h1><p class="aff">Manuscript, 2026</p></div></header>
+<main>
+<div class="stage"><div class="wrap"><div class="player">
+<video controls playsinline preload="metadata" aria-label="Demo video for EvoLinkBench"></video>
+<button class="sound" type="button" hidden>Turn on sound</button>
+<div class="wait" hidden><svg viewBox="0 0 84 84" aria-hidden="true"><circle cx="42" cy="42" r="42" fill="var(--accent)"/><path d="M33 25 L61 42 L33 59 Z" fill="var(--ink)"/></svg>The demo video will be added here soon.</div>
+</div></div></div>
+<div class="wrap"><nav class="links" aria-label="Links"><a href="poster.pdf">Poster (PDF)</a></nav>
+<section class="poster"><h2>Poster</h2><a href="poster.pdf"><img src="poster.jpg" width="2800" height="1978" loading="lazy" alt="Poster for EvoLinkBench: A Benchmark and Framework for Knowledge Graph Self-Evolution in Memory-Augmented Agents"></a><p>Select the poster to open the full-resolution PDF.</p></section></div>
+</main>
+</div>
+<script>
+// The page plays demo.mp4 from this folder. To change the video, replace that file and keep its name.
+const v = document.querySelector('video'), wait = document.querySelector('.wait'), sound = document.querySelector('.sound');
+v.addEventListener('error', () => { wait.hidden = false; v.hidden = true; sound.hidden = true; });
+v.addEventListener('loadedmetadata', () => {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  v.play().catch(() => { v.muted = true; return v.play().then(() => { sound.hidden = false; }); }).catch(() => {});
+}, { once: true });
+sound.addEventListener('click', () => { v.muted = false; sound.hidden = true; });
+v.addEventListener('volumechange', () => { if (!v.muted) sound.hidden = true; });
+v.src = 'demo.mp4';
+</script>
+</body>
+</html>
