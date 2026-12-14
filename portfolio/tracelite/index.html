@@ -24,13 +24,15 @@
 <script>
 // The page plays demo.mp4 from this folder. To change the video, replace that file and keep its name.
 const v = document.querySelector('video'), wait = document.querySelector('.wait'), sound = document.querySelector('.sound');
-v.addEventListener('error', () => { wait.hidden = false; v.hidden = true; sound.hidden = true; });
+v.addEventListener('error', () => { wait.hidden = false; v.hidden = true; if (sound) sound.hidden = true; });
 v.addEventListener('loadedmetadata', () => {
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  v.play().catch(() => { v.muted = true; return v.play().then(() => { sound.hidden = false; }); }).catch(() => {});
+  v.play().catch(() => { v.muted = true; return v.play().then(() => { if (sound) sound.hidden = false; }); }).catch(() => {});
 }, { once: true });
-sound.addEventListener('click', () => { v.muted = false; sound.hidden = true; });
-v.addEventListener('volumechange', () => { if (!v.muted) sound.hidden = true; });
+if (sound) {
+  sound.addEventListener('click', () => { v.muted = false; sound.hidden = true; });
+  v.addEventListener('volumechange', () => { if (!v.muted) sound.hidden = true; });
+}
 v.src = 'demo.mp4';
 </script>
 </body>
