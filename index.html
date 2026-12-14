@@ -10,28 +10,29 @@
 <link rel="stylesheet" href="assets/home.css">
 </head>
 <body>
-<nav class="nav" aria-label="Main"><div class="wrap"><a href="#research">Research</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></nav>
+<nav class="nav" aria-label="Main"><div class="wrap"><a href="#research">Research</a><a href="#experience">Experience</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#honors">Honors</a><a href="#contact">Contact</a></div></nav>
 <main>
 <header class="hero"><div class="wrap"><div>
-<h1>Qianxi Liu</h1>
+<h1>Qianxi Liu <span lang="zh-CN">刘前希</span></h1>
 <p class="lead">I build AI agents that remember well and read less, and vision systems that let robots measure the real world.</p>
-<p class="place">Dalian University of Technology </p>
-<p class="ln"><a href="https://github.com/lqx943576099">GitHub</a><a href="https://arxiv.org/abs/2610.28612">Latest preprint</a><a href="portfolio/index.html">Posters and demos</a></p>
-</div></div></header>
+<p class="place">Undergraduate in Artificial Intelligence, Dalian University of Technology<br>Research collaborator, ARISE Lab, The Chinese University of Hong Kong</p>
+<p class="ln"><a href="https://github.com/lqx943576099">GitHub</a><a href="https://scholar.google.com/citations?user=AAicn3sAAAAJ">Google Scholar</a><a href="mailto:liuqianxi_dlut@outlook.com">Email</a><a href="portfolio/index.html">Posters and demos</a></p>
+</div><img class="me" src="assets/avatar.png" width="960" height="1200" alt="Pixel-art portrait of Qianxi Liu"></div></header>
 <section id="research" class="sec"><div class="wrap"><h2>Research</h2><div><p class="big">My work asks how an intelligent system can keep only the evidence it needs. For language agents, that evidence is a long history of tool output. For robots, it is a noisy view of the world.</p>
 <div class="dirs">
 <div style="--c:#0B5144"><h3>Efficient LLM agents</h3><p>Coding agents re-send their full history at every step. I study which parts can be compressed, turned into images or dropped without hurting results.</p></div>
 <div style="--c:#43277A"><h3>Agent memory and knowledge graphs</h3><p>Graph memory often stays as it was first built. I study how it can find missing relations, check the evidence and update itself.</p></div>
 <div style="--c:#12385F"><h3>Vision for robots</h3><p>Shiny metal parts break depth cameras. I use image geometry to recover real sizes and positions that a robot arm can act on.</p></div>
 </div></div></div></section>
+<section id="experience" class="sec"><div class="wrap"><h2>Experience</h2><div><article class="row"><p class="when">2026.07 to present</p><div><h3>ARISE Lab, The Chinese University of Hong Kong</h3><p class="venue">Research collaborator</p><p>I work on shorter histories for coding agents. As second author of <a href="portfolio/tracelite/index.html">TraceLite</a>, I helped build a training-free method that cuts input tokens by 33% on SWE-bench Verified.</p></div></article><article class="row"><p class="when">2025.09 to 2026.11</p><div><h3>Dalian University of Technology</h3><p class="venue">Undergraduate research</p><p>I co-led a <a href="portfolio/industry/index.html">visual pre-sorting method</a> for shiny metal parts, published in <i>Measurement</i>. I then led <a href="portfolio/evolinkbench/index.html">EvoLinkBench</a>, a benchmark for knowledge graphs that update themselves.</p></div></article></div></div></section>
 <section id="publications" class="sec"><div class="wrap"><h2>Publications</h2><div><h3 class="grp">Published</h3>
 <article class="pub"><a class="th" href="portfolio/industry/index.html"><img src="assets/presorting-pipeline.jpg" width="1800" height="488" alt="Five-stage measurement pipeline on square and round tabletops"></a>
 <div><h3>A low-cost visual pre-sorting method validated under controlled conditions</h3><p><b>Qianxi Liu</b>*, Junfeng Cui*, Yitao Pan</p><p class="venue">Measurement 295 (2027) 123888. *Equal contribution</p><p class="ln"><a href="https://doi.org/10.1016/j.measurement.2026.123888">Paper</a><a href="portfolio/industry/index.html">Demo</a><a href="portfolio/industry/poster.pdf">Poster</a><a href="https://github.com/lqx943576099/Industry_detect">Dataset</a></p></div></article>
-<h3 class="grp">Preprints and manuscripts</h3>
+<h3 class="grp">Under review</h3>
 <article class="pub"><a class="th" href="portfolio/tracelite/index.html"><img src="assets/tracelite-overview.jpg" width="578" height="267" alt="Overview of TraceLite"></a>
-<div><h3>TraceLite: Efficient Trace Reduction for SWE Agents via Optical Compression and Redundancy Removal</h3><p>Jingyu Xiao, <b>Qianxi Liu</b>, Yintong Huo, Yuan Jiang, Michael R. Lyu</p><p class="venue">arXiv preprint, October 2026 </p><p class="ln"><a href="https://arxiv.org/abs/2610.28612">Paper</a><a href="portfolio/tracelite/index.html">Demo</a><a href="portfolio/tracelite/poster.pdf">Poster</a><a href="https://github.com/xjywhu/TraceLite">Code</a></p></div></article>
+<div><h3>TraceLite: Efficient Trace Reduction for SWE Agents via Optical Compression and Redundancy Removal</h3><p>Jingyu Xiao, <b>Qianxi Liu</b>, Yintong Huo, Yuan Jiang, Michael R. Lyu</p><p class="venue">Under review. arXiv preprint, October 2026</p><p class="ln"><a href="https://arxiv.org/abs/2610.28612">Paper</a><a href="portfolio/tracelite/index.html">Demo</a><a href="portfolio/tracelite/poster.pdf">Poster</a><a href="https://github.com/xjywhu/TraceLite">Code</a></p></div></article>
 <article class="pub"><a class="th" href="portfolio/evolinkbench/index.html"><img src="assets/evolinkbench-overview.jpg" width="1600" height="259" alt="How EvoLinkBench tests graph self-evolution"></a>
-<div><h3>EvoLinkBench: A Benchmark and Framework for Knowledge Graph Self-Evolution in Memory-Augmented Agents</h3><p><b>Qianxi Liu</b>, Cuili Yao, Bingxin Ma</p><p class="venue">Manuscript, 2026</p><p class="ln"><a href="portfolio/evolinkbench/index.html">Demo</a><a href="portfolio/evolinkbench/poster.pdf">Poster</a></p></div></article></div></div></section>
+<div><h3>EvoLinkBench: A Benchmark and Framework for Knowledge Graph Self-Evolution in Memory-Augmented Agents</h3><p><b>Qianxi Liu</b>, Cuili Yao, Bingxin Ma</p><p class="venue">Under review</p><p class="ln"><a href="portfolio/evolinkbench/index.html">Demo</a><a href="portfolio/evolinkbench/poster.pdf">Poster</a></p></div></article></div></div></section>
 <section id="projects" class="proj"><div class="wrap"><h2>Projects</h2></div>
 <article style="--theme:#12385F;--accent:#FFC53D;--ink:#12263B"><div class="wrap"><div><h3>Sorting shiny bolts with a low-cost camera</h3><p>An RGB-D camera looks at a table of bolts and washers. The system finds each part, measures it in millimetres and tells a UR5 arm where to pick. It completed 90 of 90 grasps across 10 test scenes.</p><div class="acts"><a class="btn" href="portfolio/industry/index.html"><svg viewBox="0 0 84 84" aria-hidden="true"><circle cx="42" cy="42" r="42" fill="var(--ink)"/><path d="M33 25 L61 42 L33 59 Z" fill="var(--accent)"/></svg>Watch the demo</a><a href="portfolio/industry/poster.pdf">Poster (PDF)</a></div></div>
 <img src="assets/robot.jpg" width="1346" height="840" alt="UR5 gripper reaching for bolts on a round tabletop"></div></article>
@@ -41,7 +42,12 @@
 <img class="pad" src="assets/evolinkbench-graph.jpg" width="1600" height="468" alt="Knowledge graph figure from EvoLinkBench"></div></article>
 <article class="plain"><div class="wrap"><div><h3>DocThinker: memory for long documents</h3><p>An open-source framework that turns documents and conversations into a knowledge graph that keeps growing with use. I am a main contributor, working on graph evolution and session memory.</p><p class="ln"><a href="https://github.com/Yang-Jiashu/Doc-thinker">Code on GitHub</a></p></div></div></article>
 </section>
-<section id="contact" class="sec"><div class="wrap"><h2>Contact</h2><div><p class="big">Find me on <a href="https://github.com/lqx943576099">GitHub</a>. </p></div></div></section>
+<section id="education" class="sec"><div class="wrap"><h2>Education</h2><div><article class="row"><p class="when">2024.09 to present</p><div><h3>Dalian University of Technology</h3><p class="venue">Undergraduate in Artificial Intelligence, School of Future Technology</p></div></article></div></div></section>
+<section id="honors" class="sec"><div class="wrap"><h2>Honors</h2><div><h3 class="grp">RoboCup China national finals</h3>
+<ul class="hon"><li><span class="when">2026</span><span><b>Champion, First Prize</b> 3D Recognition</span></li><li><span class="when">2026</span><span><b>Runner-up, First Prize</b> Industrial Measurement</span></li><li><span class="when">2026</span><span><b>Second Prize</b> Robot+ Innovation</span></li><li><span class="when">2026</span><span><b>Third Prize</b> AI+ Innovation, with DocThinker</span></li><li><span class="when">2025</span><span><b>First Prize</b> 3D Recognition</span></li><li><span class="when">2025</span><span><b>Third Place, First Prize</b> Industrial Measurement</span></li></ul>
+<h3 class="grp">Other awards</h3>
+<ul class="hon"><li><span class="when">2026</span><span><b>Yanbao Scholarship</b> </span></li><li><span class="when">2025, 2026</span><span><b>Academic Excellence Scholarship</b> Second Class</span></li><li><span class="when">2025, 2026</span><span><b>Outstanding Student</b> Dalian University of Technology</span></li><li><span class="when">2024, 2025</span><span><b>Merit Award</b> Tsinghua Dexterous Hand Competition</span></li></ul></div></div></section>
+<section id="contact" class="sec"><div class="wrap"><h2>Contact</h2><div><p class="big">Email me at <a href="mailto:liuqianxi_dlut@outlook.com">liuqianxi_dlut@outlook.com</a>.</p></div></div></section>
 </main>
 </body>
 </html>
